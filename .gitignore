@@ -1,6 +1,8 @@
 backend/aitestflow.db
 backend/**/__pycache__/
 backend/.venv/
+.runtime/
+.idea/
 frontend/node_modules/
 frontend/dist/
 .env
