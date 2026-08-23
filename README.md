@@ -1,8 +1,14 @@
 ﻿# 灵测AI
 
 灵测AI 是一个本地 AI 辅助测试管理平台，适合个人测试流程练习、作品集演示和本机自动化验证。
-#实际界面
-![Uploading PixPin_2026-08-23_14-35-11.png…]()
+
+# 实际界面
+<img width="1877" height="907" alt="PixPin_2026-08-23_14-35-11" src="https://github.com/user-attachments/assets/030474ec-fce2-42d5-b663-8ab3b3462562" />
+<img width="1872" height="904" alt="PixPin_2026-08-23_14-35-31" src="https://github.com/user-attachments/assets/a4993111-2dd0-4143-9469-9f23113b0a06" />
+<img width="1910" height="932" alt="PixPin_2026-08-23_14-35-51" src="https://github.com/user-attachments/assets/9b7fe493-7674-4223-8a8b-41b6dc26f311" />
+<img width="1891" height="937" alt="PixPin_2026-08-23_14-36-15" src="https://github.com/user-attachments/assets/c09ff1cd-6592-4795-9ce5-4d3d68e566f0" />
+<img width="1891" height="937" alt="PixPin_2026-08-23_14-36-40" src="https://github.com/user-attachments/assets/1c8b3d6f-8175-415b-a88f-20816c8366d6" />
+<img width="1891" height="937" alt="PixPin_2026-08-23_14-37-01" src="https://github.com/user-attachments/assets/c86524ae-92e9-48e1-be06-8c0381433efe" />
 
 
 ## 技术栈
